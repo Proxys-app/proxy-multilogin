@@ -1,3 +1,5 @@
+[![proxys.app: Proxy Móvel brasileiro dedicado](assets/banner.png)](https://proxys.app)
+
 # Proxy no Multilogin: configuração do Proxy Móvel brasileiro (proxys.app)
 
 [English](README.en.md)
